@@ -41,7 +41,10 @@ export default defineConfig({
   server: {
     allowedHosts: [host],
     cors: {
-      preflightContinue: true,
+      origin: "*",
+      methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+      allowedHeaders: ["Content-Type", "Authorization"],
+      credentials: true,
     },
     port: Number(process.env.PORT || 3000),
     hmr: hmrConfig,

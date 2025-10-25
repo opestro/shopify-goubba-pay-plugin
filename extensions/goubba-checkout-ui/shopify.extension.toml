@@ -1,0 +1,18 @@
+# Learn more about configuring your checkout UI extension:
+# https://shopify.dev/docs/api/checkout-ui-extensions/configuration
+
+api_version = "2025-01"
+
+[[extensions]]
+name = "goubba-checkout-ui"
+handle = "goubba-checkout-ui"
+uid = "a7e8a4ca-0803-3404-8187-2931136a5e9ef1f27109"
+type = "ui_extension"
+
+[extensions.capabilities]
+api_access = true
+network_access = true
+
+[[extensions.targeting]]
+target = "purchase.checkout.payment-method-list.render-after"
+module = "./src/index.jsx"
