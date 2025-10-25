@@ -30,3 +30,25 @@ model Session {
   collaborator  Boolean?  @default(false)
   emailVerified Boolean?  @default(false)
 }
+
+model GoubbaMerchantSettings {
+  id          String  @id @default(uuid())
+  shop        String  @unique
+  apiKey      String
+  environment String  @default("sandbox")
+  enabled     Boolean @default(false)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model GoubaPaymentTransaction {
+  id              String   @id @default(uuid())
+  shop            String
+  orderId         String
+  transactionId   String   @unique
+  amount          Float
+  status          String
+  goubaResponse   String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
