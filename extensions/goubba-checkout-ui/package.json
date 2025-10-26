@@ -11,7 +11,7 @@
     "@shopify/ui-extensions": "^2024.10.0",
     "@shopify/ui-extensions-react": "^2024.10.0",
     "react": "^18.2.0",
-    "react-reconciler": "^0.29.0"
+    "react-reconciler": "^0.33.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.2.0",
